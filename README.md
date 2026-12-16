@@ -1,15 +1,25 @@
 # Hi, I'm Grzegorz 👋
 
-Senior Frontend Developer with over 14 years of experience, working at Xebia since 2019. I have 9 years of experience with React.js, 7 with TypeScript and nearly 3 with Next.js. I specialize in e-commerce platforms (retail, travel) and SEO/CRO, and have experience in payments (PCI, 3D Secure). I own production code: I diagnose issues quickly, ship changes safely, deliver new features, run A/B tests and optimize Core Web Vitals.
+**Senior Frontend Developer | React, Next.js, TypeScript | E-commerce & Performance**
 
-🔍 **Open to work** — remote or hybrid (Wrocław), B2B contract or employment contract. Available from January 2027 (negotiable). I am looking for a product team I can commit to for the long term.
+14 years in frontend, at Xebia since 2019. React for nearly 10 years, TypeScript for 7, Next.js for nearly 3. I build and run e-commerce frontends (retail, travel), own SEO and CRO features, and have shipped payments code (PCI, 3D Secure, Apple Pay). I work with AI agents every day and keep them behind tests, types and code review.
+
+🔍 **Open to work:** remote or hybrid (Wrocław), B2B or employment contract, available from January 2027 (negotiable). I'm looking for a product team I can stay with for the long term.
+
+## What I bring
+
+- **Production ownership:** codebase and technical decisions for SEO/CRO features; monitoring in Datadog, diagnosing and fixing production issues, A/B tests and feature flags in Optimizely, Core Web Vitals and accessibility audits in Lighthouse.
+- **AI-assisted delivery with guardrails:** Claude Code and GitHub Copilot in daily work; clear context for agents (project rules, constraints, component boundaries); every AI change goes through tests and review.
+- **Architecture:** micro-frontends (Webpack Module Federation), migrations from legacy monoliths, shared component libraries in Storybook.
+- **Team:** code reviews (also for people outside my team), coding standards, sprint planning with the Product Owner, onboarding new developers, leading the internal React.js guild.
 
 ## Selected achievements
 
-- **Payments library (PCI):** a framework-agnostic card payment implementation in TypeScript (3D Secure, Apple Pay), built in a two-person team.
-- **Migration of 4,000+ redirects (Akamai → Contentful):** CMS users now add redirects themselves, without involving support, SEO/CRO or DevOps.
-- **Dependency security (Dependabot):** resolved security alerts across ~50 client repositories, including shared frontend libraries.
-- **Internal React.js guild:** lead and moderator for over a year (15–30+ attendees from various projects).
+- **4,000+ redirects moved from Akamai to Contentful:** I wrote the migration, reporting and clean-up scripts (Node.js, with Claude Code). Redirects used to wait weeks in a support → SEO/CRO → DevOps queue; now the client's CMS admins add them themselves.
+- **Dependency security:** cleared GitHub Dependabot alerts across ~50 client repositories, including shared frontend libraries, critical and high first.
+- **Payments library (PCI):** co-built a framework-agnostic card payment library in a two-person team; I owned Apple Pay, Visa Checkout and mounting the payment fields on the page (postMessage, iframe).
+- **React.js guild at Xebia:** lead and moderator (15–30+ attendees from many projects); talks on React Compiler, PostHog and shadcn/ui.
+- **Bella Mąka:** a production site built with Claude Code agents, scoring about 100 in every Lighthouse category, accessibility included.
 
 ## Experience
 
@@ -17,40 +27,53 @@ Senior Frontend Developer with over 14 years of experience, working at Xebia sin
 
 | Period | Project | Technologies |
 |---|---|---|
-| 03/2026 – present | E-commerce (retail): codebase and technical decisions for SEO and CRO features | Next.js (App Router, SSR/SSG), React Server Components, TypeScript, Contentful, Akamai, Optimizely, Datadog |
-| 08/2025 – 03/2026 | E-commerce (travel): holiday booking platform, A/B tests, full-time pair programming | Next.js (App Router, SSR/SSG), React, TypeScript, Optimizely, Core Web Vitals |
-| 04/2024 – 08/2025 | Healthcare app for the UK market, including checkout | Next.js (App Router, SSR/SSG), React, TypeScript |
-| 10/2022 – 04/2024 | Compliance platform: microfrontends, shared component library | React, TypeScript, Webpack Module Federation, Storybook |
-| 01/2022 – 10/2022 | Gift card back office for operations and finance teams | React, TypeScript, Ant Design, Jest, Webpack, i18next, JWT |
-| 01/2019 – 01/2022 | Payments library (PCI) with secure cross-domain data storage | TypeScript, 3D Secure, Apple Pay, postMessage, iframe |
+| 03/2026 – present | E-commerce (retail): SEO and CRO features, monitoring, A/B tests | Next.js, React Server Components, TypeScript, Contentful, Akamai, Optimizely, Datadog, Hotjar, Claude Code, GitHub Copilot |
+| 08/2025 – 03/2026 | E-commerce (travel): holiday booking platform with dynamic filters and secure payments; full-time pair programming | Next.js, React, TypeScript, Optimizely, shadcn/ui, React Query, Redux Toolkit, Claude Code, GitHub Copilot |
+| 04/2024 – 08/2025 | Healthcare app for the UK market, including checkout up to the payment step | Next.js, React, TypeScript, React Query, Redux Toolkit |
+| 10/2022 – 04/2024 | Compliance platform: micro-frontends replacing a .NET monolith, shared component library | React, TypeScript, React Router, Webpack Module Federation, Storybook |
+| 01/2022 – 10/2022 | Gift card back office for operations and finance teams: filtering, sorting, financial reports | React, TypeScript, React Router, Ant Design, i18next, JWT |
+| 01/2019 – 01/2022 | Payments library (PCI) with secure cross-domain data storage | TypeScript, 3D Secure, Apple Pay, Visa Checkout, postMessage, iframe |
 
-**Avra sp. z o.o.** · 10/2014 – 12/2018 · Frontend Developer on an employee benefits platform; migration of the frontend from jQuery to React.js.
+Testing across these projects: Jest, React Testing Library, Cypress. CI/CD: Azure DevOps.
+
+**Avra sp. z o.o.** · 10/2014 – 12/2018 · Frontend Developer on one of the largest employee benefits platforms in Poland: frontend migration from jQuery to React.js within a move from a monolith to microservices.
 
 Client work is private. Full history: [CV and career](https://pixelite.pl/en/portfolio).
 
 ## Technical skills
 
-- **Frontend:** React.js, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, responsive design
-- **Rendering, performance and accessibility:** SSR, SSG, ISR, CSR, Core Web Vitals (Lighthouse), performance optimization, accessibility (WCAG)
-- **State, data, forms and routing:** TanStack Query, Redux, Redux Toolkit, SWR, React Router, React Hook Form, REST API
-- **UI and styling:** Tailwind CSS, shadcn/ui, MUI, Ant Design, styled-components, CSS Modules, Sass/LESS, design system (Storybook)
-- **Testing:** Vitest, Jest, React Testing Library, Cypress, Playwright, MSW
-- **Architecture and build:** micro-frontends (Webpack Module Federation), monorepo (Turborepo, pnpm workspaces), Webpack, Vite, Node.js (scripting)
-- **CI/CD and cloud:** Azure DevOps, GitHub, GitLab, SonarQube, Dependabot, Vercel
-- **E-commerce, SEO, CRO and analytics:** Optimizely (A/B tests, feature flags), PostHog, Hotjar, Datadog, Akamai; CMS: Contentful, Sanity
+- **Frontend:** React, Next.js (App Router, React Server Components), TypeScript, JavaScript (ES6+), HTML5, CSS3, responsive design
+- **Rendering and performance:** SSR, SSG, ISR, CSR, Core Web Vitals, Lighthouse
+- **State, data and routing:** TanStack Query, SWR, Redux, Redux Toolkit, Context API, React Router, React Hook Form, REST API
+- **UI and styling:** Tailwind CSS, shadcn/ui, MUI, Ant Design, styled-components, CSS Modules, Sass/LESS, Storybook
+- **Testing:** Jest, Vitest, React Testing Library, Cypress, Playwright, MSW
+- **Architecture and build:** micro-frontends (Webpack Module Federation), monorepos (Turborepo, Nx, pnpm workspaces), Webpack, Vite, Node.js (scripting)
+- **CI/CD and hosting:** Azure DevOps, GitHub Actions, GitLab, SonarQube, Dependabot, Vercel
+- **E-commerce, SEO, CRO and analytics:** Optimizely (A/B tests, feature flags), Datadog, Hotjar, PostHog, Akamai; CMS: Contentful, Sanity
 - **Payments and security:** PCI, 3D Secure, Apple Pay, JWT
+- **AI tools:** Claude Code, GitHub Copilot, Herdr
 
 ## Personal projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**bella-maka**](https://github.com/grzeg/bella-maka) · [live](https://bellamaka.pl) | Bilingual (PL/EN) website for a local pizzeria, built with Claude Code | Next.js (SSR/ISR), TypeScript, Tailwind CSS, shadcn/ui, Sanity, Storybook, Vitest, Playwright, Vercel |
+| [**bella-maka**](https://github.com/grzeg/bella-maka) · [live](https://bellamaka.pl) | Bilingual (PL/EN) website for a local pizzeria, built with Claude Code agents | Next.js, TypeScript, Tailwind CSS, shadcn/ui, Sanity, Storybook, Vitest, Playwright, Vercel |
 | [**pixelite**](https://github.com/grzeg/pixelite) · [live](https://pixelite.pl) | My personal site: career, blog, contact (PL/EN) | Next.js, TypeScript, Sanity, Storybook, Playwright |
 | [**coinjar**](https://github.com/grzeg/coinjar) | Household budget app with enforced module boundaries | React, Nx, Vite, MUI, TanStack Query, Zustand, Zod, Vitest, Playwright |
+| [**armory.ai**](https://github.com/grzeg/armory.ai) | My AI toolkit: skills, agents, settings and `AGENTS.md` / `CLAUDE.md` templates for Claude Code | Claude Code |
+| [**papero**](https://github.com/grzeg/papero) | Headless e-commerce store and showcase for a workshop furniture business (work in progress) | Headless CMS, e-commerce |
 
 ## How I work with AI
 
-I work with Claude Code day to day (code review, migrations, coding) and keep it on a short leash: strict TypeScript, required CI checks, e2e tests on a real build, and written rules for the agent in `AGENTS.md` / `CLAUDE.md`. The tool writes fast; the gates decide what ships. I hold the Google Cloud Generative AI Leader certification.
+AI writes fast; gates decide what ships. In practice:
+
+- **Context first:** each repo has written rules for agents (`AGENTS.md` / `CLAUDE.md`): conventions, constraints and component boundaries, so the output fits the codebase and is easy to merge.
+- **Guardrails:** strict TypeScript, unit and e2e tests (Vitest, Playwright), git hooks and required CI checks. An AI change that breaks them does not land.
+- **Review:** I read and own every change. For very large or AI-generated pull requests at work I use Claude Code as a second reviewer, not as the only one.
+- **Parallel agents:** I run several Claude Code agents side by side in Herdr, each on its own task.
+- **Reusable setup:** my skills, agents and templates live in [armory.ai](https://github.com/grzeg/armory.ai).
+
+Certification: Google Cloud Generative AI Leader (valid until 07/2029). Also Professional Scrum Master I (PSM I).
 
 ## Get in touch
 
