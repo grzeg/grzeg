@@ -2,7 +2,7 @@
 
 **Senior Frontend Developer | React, Next.js, TypeScript | E-commerce & Performance**
 
-14 years in frontend, at Xebia since 2019. React for nearly 10 years, TypeScript for 7, Next.js for nearly 3. I build and run e-commerce frontends (retail, travel), own SEO and CRO features, and have shipped payments code (PCI, 3D Secure, Apple Pay). I work with AI agents every day and keep them behind tests, types and code review.
+14 years in frontend, at Xebia since 2019. React for nearly 10 years, TypeScript for 7, Next.js for nearly 3. I build and run e-commerce frontends (nicotine industry, travel), own SEO and CRO features, and have shipped payments code (PCI, 3D Secure, Apple Pay). I work with AI agents every day and keep them behind tests, types and code review.
 
 🔍 **Open to work:** remote or hybrid (Wrocław), B2B or employment contract, available from January 2027 (negotiable). I'm looking for a product team I can stay with for the long term.
 
@@ -27,7 +27,7 @@
 
 | Period | Project | Technologies |
 |---|---|---|
-| 03/2026 – present | E-commerce (retail): SEO and CRO features, monitoring, A/B tests | Next.js, React Server Components, TypeScript, Contentful, Akamai, Optimizely, Datadog, Hotjar, Claude Code, GitHub Copilot |
+| 03/2026 – present | E-commerce (nicotine industry): SEO and CRO features, monitoring, A/B tests | Next.js, React Server Components, TypeScript, Contentful, Akamai, Optimizely, Datadog, Hotjar, Claude Code, GitHub Copilot |
 | 08/2025 – 03/2026 | E-commerce (travel): holiday booking platform with dynamic filters and secure payments; full-time pair programming | Next.js, React, TypeScript, Optimizely, shadcn/ui, React Query, Redux Toolkit, Claude Code, GitHub Copilot |
 | 04/2024 – 08/2025 | Healthcare app for the UK market, including checkout up to the payment step | Next.js, React, TypeScript, React Query, Redux Toolkit |
 | 10/2022 – 04/2024 | Compliance platform: micro-frontends replacing a .NET monolith, shared component library | React, TypeScript, React Router, Webpack Module Federation, Storybook |
@@ -37,6 +37,13 @@
 Testing across these projects: Jest, React Testing Library, Cypress. CI/CD: Azure DevOps.
 
 **Avra sp. z o.o.** · 10/2014 – 12/2018 · Frontend Developer on one of the largest employee benefits platforms in Poland: frontend migration from jQuery to React.js within a move from a monolith to microservices.
+
+**Earlier roles**
+
+- **Pixelite** · 06/2014 – 12/2018 · Freelance Web Developer (alongside a full-time job)
+- **The Green Line** · 05/2014 – 10/2014 · Junior Web Developer
+- **Funmedia** · 10/2013 – 04/2014 · Junior Web Developer
+- **Credit Suisse CoE Wrocław** · 07/2012 – 04/2013 · Junior Web Developer / Publisher
 
 Client work is private. Full history: [CV and career](https://pixelite.pl/en/portfolio).
 
@@ -73,7 +80,16 @@ AI writes fast; gates decide what ships. In practice:
 - **Parallel agents:** I run several Claude Code agents side by side in Herdr, each on its own task.
 - **Reusable setup:** my skills, agents and templates live in [armory.ai](https://github.com/grzeg/armory.ai).
 
-Certification: Google Cloud Generative AI Leader (valid until 07/2029). Also Professional Scrum Master I (PSM I).
+## Education
+
+- **Wrocław University of Science and Technology**, Faculty of Information and Communication Technology: Teleinformatics (MEng), 10/2007 – 06/2012
+- **Wrocław University of Science and Technology**, Faculty of Management: Management (Bachelor's degree), 10/2010 – 06/2013, in parallel
+
+## Courses and certifications
+
+- **Google Cloud Generative AI Leader** · 06/2026 · valid until 07/2029
+- **10xdevs, 3rd edition (Builder part)** · 09/2026 · course on planning, building, testing and maintaining applications written with AI agents; no certificate
+- **Professional Scrum Master I (PSM I)** · 10/2016 · no expiry
 
 ## Get in touch
 
