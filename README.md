@@ -60,7 +60,7 @@ Client work is private. Full history: [CV and career](https://pixelite.pl/en/por
 | [**bella-maka**](https://github.com/grzeg/bella-maka) · [live](https://bellamaka.pl) | Bilingual (PL/EN) website for a local pizzeria, built with Claude Code agents | Next.js, TypeScript, Tailwind CSS, shadcn/ui, Sanity, Storybook, Vitest, Playwright, Vercel |
 | [**pixelite**](https://github.com/grzeg/pixelite) · [live](https://pixelite.pl) | My personal site: career, blog, contact (PL/EN) | Next.js, TypeScript, Sanity, Storybook, Playwright |
 | [**coinjar**](https://github.com/grzeg/coinjar) | Household budget app with enforced module boundaries | React, Nx, Vite, MUI, TanStack Query, Zustand, Zod, Vitest, Playwright |
-| [**armory.ai**](https://github.com/grzeg/armory.ai) | My AI toolkit: skills, agents, settings and `AGENTS.md` / `CLAUDE.md` templates for Claude Code | Claude Code |
+| [**ai-workbench**](https://github.com/grzeg/ai-workbench) | My AI toolkit: skills, agents, settings and `AGENTS.md` / `CLAUDE.md` templates for Claude Code | Claude Code |
 | [**papero**](https://github.com/grzeg/papero) | Headless e-commerce store and showcase for a workshop furniture business (work in progress) | Headless CMS, e-commerce |
 
 ## How I work with AI
@@ -71,7 +71,7 @@ AI writes fast; gates decide what ships. In practice:
 - **Guardrails:** strict TypeScript, unit and e2e tests (Vitest, Playwright), git hooks and required CI checks. An AI change that breaks them does not land.
 - **Review:** I read and own every change. For very large or AI-generated pull requests at work I use Claude Code as a second reviewer, not as the only one.
 - **Parallel agents:** I run several Claude Code agents side by side in Herdr, each on its own task.
-- **Reusable setup:** my skills, agents and templates live in [armory.ai](https://github.com/grzeg/armory.ai).
+- **Reusable setup:** my skills, agents and templates live in [ai-workbench](https://github.com/grzeg/ai-workbench).
 
 Certification: Google Cloud Generative AI Leader (valid until 07/2029). Also Professional Scrum Master I (PSM I).
 
