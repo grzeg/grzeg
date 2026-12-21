@@ -2,7 +2,13 @@
 
 **Senior Frontend Developer | React, Next.js, TypeScript | E-commerce & Performance**
 
-14 years in frontend, at Xebia since 2019. React for nearly 10 years, TypeScript for 7, Next.js for nearly 3. I build and run e-commerce frontends (nicotine industry, travel), own SEO and CRO features, and have shipped payments code (PCI, 3D Secure, Apple Pay). I work with AI agents every day and keep them behind tests, types and code review.
+Senior Frontend Developer with 14+ years of experience, 9+ of them with React. I have worked in companies of every size, from startups and software houses to large corporations, and I also freelanced. In recent years I have focused on e-commerce (nicotine industry, travel): SEO/CRO, Core Web Vitals, A/B tests in Optimizely and secure payment flows. Since 2019 at Xebia (formerly PGS Software).
+
+I value a close-knit team more than any particular technology. People describe me as solid, calm, thorough and conciliatory, and as someone who explains things patiently. I help others grow through code reviews, onboarding and the internal React.js guild I moderate (15–30+ attendees). My favorite work is migrating legacy code to modern solutions, and the harder the case, the better. At Avra, I moved a platform view by view from jQuery spaghetti and sprite-based CSS to React SPA views. Most recently: 4,000+ redirects from Akamai to Contentful.
+
+I use AI daily (Claude Code, GitHub Copilot) for implementation, tests, code review and documentation. I control agent-written code with project rules, hooks, tests and CI, but the last word is mine: I read the changes myself and click merge.
+
+Stack: React, Next.js (SSR, SSG, ISR, CSR, RSC), TypeScript, Tailwind CSS, TanStack Query, Jest, Cypress / Playwright, Storybook, Contentful, Optimizely.
 
 🔍 **Open to work:** remote or hybrid (Wrocław), B2B or employment contract, available from January 2027 (negotiable). I'm looking for a product team I can stay with for the long term.
 
