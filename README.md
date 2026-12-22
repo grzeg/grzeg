@@ -22,7 +22,7 @@ Stack: React, Next.js (SSR, SSG, ISR, CSR, RSC), TypeScript, Tailwind CSS, TanSt
 ## Selected achievements
 
 - **4,000+ redirects moved from Akamai to Contentful:** I wrote the migration, reporting and clean-up scripts (Node.js, with Claude Code). Redirects used to wait weeks in a support → SEO/CRO → DevOps queue; now the client's CMS admins add them themselves.
-- **Dependency security:** cleared GitHub Dependabot alerts across ~50 client repositories, including shared frontend libraries, critical and high first.
+- **Dependency security:** closed all critical and high GitHub Dependabot alerts and most of the lower-severity ones across ~50 client repositories, including shared frontend libraries.
 - **Payments library (PCI):** co-built a framework-agnostic card payment library in a two-person team; I owned Apple Pay, Visa Checkout and mounting the payment fields on the page (postMessage, iframe).
 - **React.js guild at Xebia:** lead and moderator (15–30+ attendees from many projects); talks on React Compiler, PostHog and shadcn/ui.
 - **Bella Mąka:** a production site built with Claude Code agents, scoring about 100 in every Lighthouse category, accessibility included.
@@ -42,7 +42,7 @@ Stack: React, Next.js (SSR, SSG, ISR, CSR, RSC), TypeScript, Tailwind CSS, TanSt
 
 Testing across these projects: Jest, React Testing Library, Cypress. CI/CD: Azure DevOps.
 
-**Avra sp. z o.o.** · 10/2014 – 12/2018 · Frontend Developer on one of the largest employee benefits platforms in Poland: frontend migration from jQuery to React.js within a move from a monolith to microservices.
+**Avra sp. z o.o.** · 10/2014 – 12/2018 · Frontend Developer on one of the largest employee benefits platforms in Poland: frontend migration from jQuery to React.js within a move from a monolith to microservices. Also a customer forum for a large DIY retail chain and a marketplace connecting customers with local specialists.
 
 **Earlier roles**
 
