@@ -31,10 +31,10 @@ I am looking for a product team, ideally for the long term, remote or hybrid fro
 
 | Period | Project | Technologies |
 |---|---|---|
-| 03/2026 – present | E-commerce (nicotine industry): SEO and CRO features, monitoring, A/B tests | Next.js, React Server Components, TypeScript, Contentful, Akamai, Optimizely, Datadog, Hotjar, Claude Code, GitHub Copilot |
-| 08/2025 – 03/2026 | E-commerce (travel): holiday booking platform with dynamic filters and secure payments; full-time pair programming | Next.js, React, TypeScript, Optimizely, shadcn/ui, React Query, Redux Toolkit, Claude Code, GitHub Copilot |
-| 04/2024 – 08/2025 | Healthcare app for the UK market, including checkout up to the payment step | Next.js, React, TypeScript, React Query, Redux Toolkit |
-| 10/2022 – 04/2024 | Compliance platform: micro-frontends replacing a .NET monolith, shared component library | React, TypeScript, React Router, Webpack Module Federation, Storybook |
+| 03/2026 – present | E-commerce (nicotine industry): SEO and CRO features, monitoring, A/B tests | Next.js, React Server Components, TypeScript, Contentful, Akamai, Optimizely, Datadog, Hotjar, Claude Code, GitHub Copilot, Figma |
+| 08/2025 – 03/2026 | E-commerce (travel): holiday booking platform with dynamic filters and secure payments; full-time pair programming | Next.js, React, TypeScript, Optimizely, shadcn/ui, React Query, Redux Toolkit, Claude Code, GitHub Copilot, Figma |
+| 04/2024 – 08/2025 | Healthcare app for the UK market, including checkout up to the payment step | Next.js, React, TypeScript, React Query, Redux Toolkit, Figma |
+| 10/2022 – 04/2024 | Compliance platform: micro-frontends replacing a .NET monolith, shared component library | React, TypeScript, React Router, Webpack Module Federation, Storybook, Figma |
 | 01/2022 – 10/2022 | Gift card back office for operations and finance teams: filtering, sorting, financial reports | React, TypeScript, React Router, Ant Design, i18next, JWT |
 | 01/2019 – 01/2022 | Payments library (PCI) with secure cross-domain data storage | TypeScript, 3D Secure, Apple Pay, Visa Checkout, postMessage, iframe |
 
@@ -56,7 +56,7 @@ Client work is private. Full history: [CV and career](https://pixelite.pl/en/por
 - **Frontend:** React, Next.js (App Router, React Server Components), TypeScript, JavaScript (ES6+), HTML5, CSS3, responsive design
 - **Rendering and performance:** SSR, SSG, ISR, CSR, Core Web Vitals, Lighthouse
 - **State, data and routing:** TanStack Query, SWR, Redux, Redux Toolkit, Context API, React Router, React Hook Form, REST API
-- **UI and styling:** Tailwind CSS, shadcn/ui, MUI, Ant Design, styled-components, CSS Modules, Sass/LESS, Storybook
+- **UI and styling:** Tailwind CSS, shadcn/ui, MUI, Ant Design, styled-components, CSS Modules, Sass/LESS, Storybook, Figma (implementing designs)
 - **Testing:** Jest, Vitest, React Testing Library, Cypress, Playwright, MSW
 - **Architecture and build:** micro-frontends (Webpack Module Federation), monorepos (Turborepo, Nx, pnpm workspaces), Webpack, Vite, Node.js (scripting)
 - **CI/CD and hosting:** Azure DevOps, GitHub Actions, GitLab, SonarQube, Dependabot, Vercel
