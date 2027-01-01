@@ -2,36 +2,36 @@
 
 **Senior Frontend Developer | React, Next.js, TypeScript | E-commerce & Performance**
 
-Senior Frontend Developer with 14+ years of experience, 9+ of them with React. I have worked in companies of every size, from startups and software houses to large corporations, and I also freelanced. In recent years I have worked mainly in e-commerce (vape, travel): SEO/CRO, Core Web Vitals and A/B tests in Optimizely. Since 2019 at Xebia (formerly PGS Software).
+Senior Frontend Developer with 14+ years of experience, 9+ of them with React. I have worked in companies of every size, from startups and software houses to large corporations, and I also freelanced. In recent years I have worked mainly in e-commerce (vape, travel): SEO/CRO, Core Web Vitals and A/B tests in Optimizely. From 2019 to 2026 at Xebia (formerly PGS Software).
 
-I value a close-knit team more than any particular technology. People describe me as solid, calm, thorough and conciliatory, and as someone who can explain difficult topics. I share knowledge: I have mentored and onboarded new people on projects, and today I moderate the internal React.js guild (15–30+ attendees). I have experience migrating legacy code to modern solutions.
+I value a close-knit team more than any particular technology. People describe me as solid, calm, thorough and conciliatory, and as someone who can explain difficult topics. I share knowledge: I have mentored and onboarded new people on projects, and at Xebia I moderated the internal React.js guild (15–30+ attendees). I have experience migrating legacy code to modern solutions.
 
 I use AI every day, with tools such as Claude Code and DeepSeek Harness. I also develop [my own agent setup](https://github.com/grzeg/ai-workbench): skills, hooks and MCP integrations.
 
-I am looking for a product team, ideally for the long term, remote or hybrid from Wrocław, available from 01.2027. Let's talk.
+I am looking for a product team, ideally for the long term, remote or hybrid from Wrocław, available immediately. Let's talk.
 
 ## What I bring
 
 - **Production ownership:** codebase and technical decisions for SEO/CRO features; monitoring in Datadog, diagnosing and fixing production issues, A/B tests and feature flags in Optimizely, Core Web Vitals and accessibility audits in Lighthouse.
 - **AI-assisted delivery with guardrails:** Claude Code and GitHub Copilot in daily work; clear context for agents (project rules, constraints, component boundaries); every AI change goes through tests and review.
 - **Architecture:** micro-frontends (Webpack Module Federation), migrations from legacy monoliths, shared component libraries in Storybook.
-- **Team:** code reviews (also for people outside my team), coding standards, sprint planning with the Product Owner, onboarding new developers, leading the internal React.js guild.
+- **Team:** code reviews (also for people outside my team), coding standards, sprint planning with the Product Owner, onboarding new developers, leading an internal React.js guild.
 
 ## Selected achievements
 
 - **4,000+ redirects moved from Akamai to Contentful:** I wrote the migration, reporting and clean-up scripts (Node.js, with Claude Code). Redirects used to wait weeks in a support → SEO/CRO → DevOps queue; now the client's CMS admins add them themselves.
 - **Dependency security:** closed all critical and high GitHub Dependabot alerts and most of the lower-severity ones across ~50 client repositories, including shared frontend libraries.
 - **Payments library (PCI):** co-built a framework-agnostic card payment library in a two-person team; I owned Apple Pay, Visa Checkout and mounting the payment fields on the page (postMessage, iframe).
-- **React.js guild at Xebia:** lead and moderator (15–30+ attendees from many projects); talks on React Compiler, PostHog and shadcn/ui.
+- **React.js guild at Xebia:** lead and moderator, 09/2025 – 12/2026 (15–30+ attendees from many projects); talks on React Compiler, PostHog and shadcn/ui.
 - **Bella Mąka:** a production site built with Claude Code agents, scoring about 100 in every Lighthouse category, accessibility included.
 
 ## Experience
 
-**Xebia (formerly PGS Software)** · 01/2019 – present · Frontend Developer → Senior Frontend Developer (10/2022)
+**Xebia (formerly PGS Software)** · 01/2019 – 12/2026 · Frontend Developer → Senior Frontend Developer (10/2022)
 
 | Period | Project | Technologies |
 |---|---|---|
-| 03/2026 – present | E-commerce (nicotine industry): SEO and CRO features, monitoring, A/B tests | Next.js, React Server Components, TypeScript, Contentful, Akamai, Optimizely, Datadog, Hotjar, Claude Code, GitHub Copilot, Figma |
+| 03/2026 – 12/2026 | E-commerce (nicotine industry): SEO and CRO features, monitoring, A/B tests | Next.js, React Server Components, TypeScript, Contentful, Akamai, Optimizely, Datadog, Hotjar, Claude Code, GitHub Copilot, Figma |
 | 08/2025 – 03/2026 | E-commerce (travel): holiday booking platform with dynamic filters and secure payments; full-time pair programming | Next.js, React, TypeScript, Optimizely, shadcn/ui, React Query, Redux Toolkit, Claude Code, GitHub Copilot, Figma |
 | 04/2024 – 08/2025 | Healthcare app for the UK market, including checkout up to the payment step | Next.js, React, TypeScript, React Query, Redux Toolkit, Figma |
 | 10/2022 – 04/2024 | Compliance platform: micro-frontends replacing a .NET monolith, shared component library | React, TypeScript, React Router, Webpack Module Federation, Storybook, Figma |
@@ -80,7 +80,7 @@ AI writes fast; gates decide what ships. In practice:
 
 - **Context first:** each repo has written rules for agents (`AGENTS.md` / `CLAUDE.md`): conventions, constraints and component boundaries, so the output fits the codebase and is easy to merge.
 - **Guardrails:** strict TypeScript, unit and e2e tests (Vitest, Playwright), git hooks and required CI checks. An AI change that breaks them does not land.
-- **Review:** I read and own every change. For very large or AI-generated pull requests at work I use Claude Code as a second reviewer, not as the only one.
+- **Review:** I read and own every change. For very large or AI-generated pull requests at work I used Claude Code as a second reviewer, not as the only one.
 - **Parallel agents:** I run several Claude Code agents side by side in Herdr, each on its own task.
 - **Reusable setup:** my skills, agents and templates live in [ai-workbench](https://github.com/grzeg/ai-workbench).
 
